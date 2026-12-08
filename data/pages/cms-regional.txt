@@ -148,6 +148,7 @@ Yahoo Calendar
 Save Ical
 Details
 2027 Mid-Atlantic Chapter Conference
+Register (Individual)
 Save to
 Google Calendar
 Yahoo Calendar
@@ -159,8 +160,13 @@ Event End Date
 03-21-2027
 Cut off date
 03-22-2027
+Individual Price
+$160.00
+Late Fee
+$25.00 (From 03-19-2027 00:00)
 Location
 Virginia Tech
+Register (Individual)
 Save to
 Google Calendar
 Yahoo Calendar
@@ -248,6 +254,7 @@ LINK: Register ( Individual ) -> https://www.music.org/events/2027-great-lakes-c
 LINK: Details -> https://www.music.org/regional-conference-gl.html
 LINK:  -> https://www.music.org/regional-conference-gl.html
 LINK: 2027 Mid-Atlantic Chapter Conference -> https://www.music.org/regional-conference-ma.html
+LINK: Register ( Individual ) -> https://www.music.org/events/2027-mid-atlantic-chapter-conference/individual-registration.html
 LINK: Details -> https://www.music.org/regional-conference-ma.html
 LINK:  -> https://www.music.org/regional-conference-ma.html
 LINK: 2027 Northwest Chapter Conference -> https://www.music.org/regional-conference-nw.html
